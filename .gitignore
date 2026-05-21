@@ -1,0 +1,21 @@
+# Tencent Cloud EdgeOne
+.env
+.edgeone/*
+.tef_dist/*
+
+# dependencies
+node_modules/
+
+# build outputs
+.next/
+out/
+
+# local deployment bindings
+.vercel/
+
+# system files
+.DS_Store
+
+# local QA artifacts
+页面预览/
+qa-*.png
