@@ -528,8 +528,8 @@ export const methodAssets = [
 ];
 
 export const contacts = [
-  { label: "邮箱", value: "your-email@example.com", color: "app-yellow" as Color, icon: "icon-chat" as IconName },
+  { label: "邮箱", value: "lukiy2522@gmail.com", color: "app-yellow" as Color, icon: "icon-chat" as IconName },
   { label: "GitHub", value: "github.com/kiylu", color: "app-blue" as Color, icon: "icon-diy" as IconName },
-  { label: "小红书", value: "Kiy 的内容岛", color: "app-pink" as Color, icon: "icon-camera" as IconName },
-  { label: "微信", value: "wechat-placeholder", color: "app-green" as Color, icon: "icon-chat" as IconName }
+  { label: "小红书", value: "lukiy9420", color: "app-pink" as Color, icon: "icon-camera" as IconName },
+  { label: "微信", value: "Bug_jax", color: "app-green" as Color, icon: "icon-chat" as IconName }
 ];
